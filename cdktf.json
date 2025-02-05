@@ -1,0 +1,7 @@
+{
+  "language": "python",
+  "app": "er-aws-dynamodb",
+  "projectId": "0f7e05d5-dc53-4cfb-92b0-35fa7aff4f68",
+  "sendCrashReports": "false",
+  "terraformProviders": ["aws@ = 5.82.2", "random@ = 3.6.3"]
+}
