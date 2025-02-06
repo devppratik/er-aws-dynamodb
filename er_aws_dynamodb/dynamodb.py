@@ -33,11 +33,13 @@ class DynamodbStack(TerraformStack):
         TerraformOutput(
             self,
             f"{self.data.output_prefix}__aws_access_key_id",
+            sensitive=True,
             value=self.iam_access_key.id,
         )
         TerraformOutput(
             self,
             f"{self.data.output_prefix}__aws_secret_access_key",
+            sensitive=True,
             value=self.iam_access_key.secret,
         )
         for key, val in dynamodb_tables_map.items():

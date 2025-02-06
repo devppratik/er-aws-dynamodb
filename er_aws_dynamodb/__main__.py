@@ -12,7 +12,7 @@ def get_ai_input() -> AppInterfaceInput:
     return parse_model(
         AppInterfaceInput,
         read_input_from_file(
-            file_path=os.environ.get("ER_INPUT_FILE", "input.json"),
+            file_path=os.environ.get("ER_INPUT_FILE", "/inputs/input.json"),
         ),
     )
 
